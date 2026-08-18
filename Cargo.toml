@@ -14,7 +14,7 @@ name = "worker"
 path = "src/bin/worker.rs"
 
 [dependencies]
-resonate = { package = "resonate-sdk", version = "0.4.0" }
+resonate = { package = "resonate-sdk", version = "0.6.0" }
 rmcp = { version = "1.5", features = ["server", "macros", "transport-io"] }
 tokio = { version = "1", features = ["full"] }
 serde = { version = "1", features = ["derive"] }
